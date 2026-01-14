@@ -12,7 +12,7 @@ It then:
 - generates tumor vs normal plots
 - generates Kaplan–Meier curves using a median split (high vs low expression) on tumor samples
 
-## Data source (as used in the notebook)
+## Data source 
 Xena hub:
 - `https://toil.xenahubs.net`
 
@@ -46,4 +46,4 @@ Rules applied in the notebook:
 - seaborn
 
 ## Outputs
-The notebook produces tables/prints and plots inline (no output files are written by the notebook code).
+The notebook produces tables/prints and plots inline. 
